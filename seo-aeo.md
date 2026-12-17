@@ -17,6 +17,8 @@ Common wrong advice (found in community skills): "allow `GPTBot` / `ClaudeBot` /
 
 **Shopify:** the default `robots.txt` already allows all of these under `User-agent: *` (about 70 Shopify rules for cart, checkout, account, search parameters). Do **not** add a named group like `User-agent: Googlebot` or `User-agent: OAI-SearchBot` to "allow" a bot: under RFC 9309 a crawler follows only its most specific group, so it would lose all of Shopify's default `Disallow` rules. Only touch `robots.txt.liquid` to *block* a training bot, and copy Shopify's default rules into that group if you do. Verify with `curl -s https://<domain>/robots.txt`.
 
+So when someone asks for "the exact robots.txt lines" to get cited on Shopify, the answer is: **add nothing**; check that the live file has no `Disallow: /` for those bots, then work on sections 2–3.
+
 Also: content that only renders with JavaScript may be invisible to AI crawlers. Product title, price, description and FAQ must be in the server HTML (Shopify themes do this by default; some page-builder apps do not).
 
 ## 2. Indexing

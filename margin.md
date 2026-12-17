@@ -12,7 +12,7 @@ Run the numbers with `python3 margin.py --help` (same formula as below).
 Gross price (shown to customer)          P
 - VAT (DE 19 %; OSS: customer's country)  P - P/1.19
 = Net revenue                             N = P/1.19
-- Product cost incl. shipping to customer C   (supplier quote, not the listing price)
+- Product cost                             C   (supplier quote incl. shipping to the customer and any import VAT/duty you pay; not the listing price)
 - Payment fee                             F   (provider %, + fixed fee, on gross P)
 - Platform transaction fee (if any)       T
 - Packaging / WEEE / battery compliance   K   (small, but real; from your dual-system and ear contracts)
@@ -26,11 +26,12 @@ Target CPA for profit                     = M - desired profit per order
 
 Fixed monthly costs (Shopify plan, apps, domain, legal-text service, accountant, insurance) come on top: divide by expected orders per month.
 
-## Example (shape only, numbers unverified)
+## Example (fees checked 17 Dec 2026; returns are an assumption)
 
-Lamp bought for 8.00 incl. shipping, sold for 29.90:
-N = 25.13 · C = 8.00 · F ≈ 1.25 · T = 0 · K ≈ 0.30 · R ≈ 2.00 → M ≈ 13.60
-→ break-even CPA ≈ 13.60, break-even ROAS ≈ 2.2. With paid social CPAs often above that for a 30 € impulse product, the store loses money unless price, AOV (bundles) or CPA improve.
+Lamp bought for 8.00 incl. shipping, sold for 29.90, Shopify Payments, 10 % returns at 20.00 loss each:
+`python3 margin.py --price 29.90 --cost 8 --pay-pct 2.1 --pay-fixed 0.30 --compliance 0.30 --return-rate 10 --return-loss 20`
+N = 25.13 · C = 8.00 · F = 0.93 · T = 0 · K = 0.30 · R = 2.00 → M = 13.90
+→ break-even CPA 13.90, break-even ROAS 2.15. With paid-social CPAs often above that for a 30 € impulse product (unverified), the store loses money unless price, AOV (bundles) or CPA improve.
 
 ## Rules of thumb
 

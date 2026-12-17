@@ -26,6 +26,7 @@ Read only what the task needs. A full launch plan touches all of them in this or
 ## Hard rules
 
 - No product goes live without the GPSR data (manufacturer, EU responsible person, warnings). No supplier answer = reject the product.
+- If the user insists on a hard-stop category (product-research.md), say the risk once, list the exact extra duties it brings (CE documents, WEEE/battery registration, importer liability), then continue with the rest of the task.
 - No payments before the legal block in legal.md is done.
 - No ad spend before the break-even CPA is computed: run `python3 margin.py --help` in this skill's folder.
 - No marketing e-mail (abandoned cart included) without double-opt-in consent or a fully met §7 (3) UWG exception.

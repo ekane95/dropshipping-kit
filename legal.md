@@ -8,6 +8,8 @@ Checked 17 Dec 2026 against the sources at the end. Not legal advice: rules chan
 - Register a Gewerbe with the city (§14 GewO), then register with the Finanzamt in ELSTER within one month (§138 AO) [1].
 - Kleinunternehmer (§19 UStG): possible up to €25k net turnover last year and €100k this year. It means no input-VAT refund, you still owe reverse-charge VAT on ads billed from abroad (Meta, Google from Ireland), and giving it up binds you for 5 years [2][3].
 - Sales to consumers in other EU countries: once they pass €10k a year in total, VAT is due at the customer's country rate (§3c UStG). Register for OSS with the BZSt [4].
+- Gewerbe registration makes you an IHK member automatically; small businesses often pay no or a reduced fee (amounts unverified, check your IHK).
+- Trade tax (Gewerbesteuer): sole proprietors have a €24,500 yearly allowance on trade profit (§11 GewStG; verify).
 - Employees: check the employment contract's rules on side jobs (Nebentätigkeit) before registering.
 
 **Shop legal texts** (buy them from a legal-text service with update service rather than writing your own)
@@ -15,6 +17,7 @@ Checked 17 Dec 2026 against the sources at the end. Not legal advice: rules chan
 - AGB, privacy policy, withdrawal notice + model form. The withdrawal period is 14 days (§355 BGB) [6].
 - Withdrawal button ("Vertrag widerrufen") in the shop is mandatory since 19 Jun 2026 (§356a BGB) [7].
 - Remove old links to the EU ODR platform: it closed on 20 Jul 2025 [8].
+- Consumer dispute resolution (VSBG): a website statement on whether you take part is required for traders with more than 10 employees (§36 VSBG); after a dispute you cannot settle, §37 VSBG information applies to all (verify with your legal-text service).
 - Cookie consent before any tracking pixel fires (§25 TDDDG) [9].
 - Prices incl. VAT with shipping info; a "was" price must be the lowest price of the last 30 days (§11 PAngV); order button clearly "zahlungspflichtig bestellen" (§312j BGB); realistic delivery times.
 
