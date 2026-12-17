@@ -1,9 +1,9 @@
 ---
-name: dropkit
+name: dropshipping-kit
 description: Use when planning, launching or running a dropshipping or small e-commerce store that sells to consumers in Germany or the EU, including Shopify setup, product selection, German/EU legal requirements (Gewerbe, VAT, OSS, Impressum, Widerruf, GPSR, VerpackG, WEEE), margins and ad budgets, SEO, AEO (being cited by ChatGPT, Claude, Perplexity, Google AI Overviews), TikTok/Meta ads, suppliers and customer service.
 ---
 
-# dropkit
+# dropshipping-kit
 
 Practical kit for a dropshipping store selling from Germany into the EU. Core rule: **facts before advice**. Every fee, threshold, date and legal duty you state comes from a file below or a source you checked now; anything else is marked *unverified*. Rules and prices change, so re-check anything dated.
 

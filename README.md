@@ -1,4 +1,4 @@
-# dropkit
+# dropshipping-kit
 
 A Claude Code skill for starting and running a dropshipping store that sells from Germany to consumers in the EU.
 
@@ -9,10 +9,10 @@ Facts were checked on 17 Dec 2026 and carry their sources. Rules and prices chan
 ## Install
 
 ```bash
-git clone https://github.com/ekane95/dropkit ~/.claude/skills/dropkit
+git clone https://github.com/ekane95/dropshipping-kit ~/.claude/skills/dropshipping-kit
 ```
 
-Restart Claude Code. The skill loads when you ask about a dropshipping or EU e-commerce store, or call it with `/dropkit`.
+Restart Claude Code. The skill loads when you ask about a dropshipping or EU e-commerce store, or call it with `/dropshipping-kit`.
 
 ## Files
 
