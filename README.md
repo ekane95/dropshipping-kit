@@ -2,7 +2,7 @@
 
 A Claude Code skill for starting and running a dropshipping store that sells from Germany to consumers in the EU.
 
-It covers product research, German/EU legal duties (Gewerbe, VAT/OSS, Impressum, Widerruf, GPSR, VerpackG, WEEE), margins and break-even ad costs, Shopify setup, SEO and AEO (being cited by ChatGPT, Claude, Perplexity and Google AI Overviews), ads and video creatives, and supplier and customer-service templates.
+It covers product research, German/EU legal duties (Gewerbe, VAT/OSS, Impressum, Widerruf, GPSR, VerpackG, WEEE), margins and break-even ad costs, Shopify setup, SEO and AEO (being cited by ChatGPT, Claude, Perplexity and Google AI Overviews), ads and video creatives, supplier and customer-service templates, e-mail marketing under German consent rules, and expansion to other EU countries. Includes a margin calculator.
 
 Facts were checked on 17 Dec 2026 and carry their sources. Rules and prices change: re-check before relying on them. This is not legal or tax advice.
 
@@ -26,6 +26,9 @@ Restart Claude Code. The skill loads when you ask about a dropshipping or EU e-c
 | `seo-aeo.md` | Crawler access, product pages that get cited, measuring |
 | `ads-creative.md` | Video creatives, test and kill rules, ad law |
 | `operations.md` | Supplier messages, German customer-service templates, chargebacks |
+| `email-retention.md` | Consent rules, double opt-in, e-mail flows |
+| `eu-expansion.md` | Austria, Netherlands, France: VAT, language, payments, packaging |
+| `margin.py` | Calculator: margin, break-even CPA and ROAS (`python3 margin.py --help`) |
 
 ## License
 

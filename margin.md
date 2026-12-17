@@ -4,6 +4,8 @@ Never quote a fee from memory. Look up the current Shopify plan, Shopify transac
 
 Checked 17 Dec 2026 (re-check before use): Shopify Basic €36/mo or €27/mo billed yearly; Shopify Payments 2.1 % + €0.30 for EEA cards; with another payment provider Shopify Basic adds a 2 % transaction fee (shopify.com/de/preise). PayPal Checkout 2.99 % + €0.39 (PayPal DE merchant fees, 4 Nov 2026).
 
+Run the numbers with `python3 margin.py --help` (same formula as below).
+
 ## Worksheet (all in EUR, prices to EU consumers include VAT)
 
 ```
