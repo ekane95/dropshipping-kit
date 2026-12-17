@@ -1,0 +1,37 @@
+# Unit economics (per order)
+
+Never quote a fee from memory. Look up the current Shopify plan, Shopify transaction fee (it applies when not using Shopify's own payments) and payment provider fees on their pricing pages, and mark any number you could not check as unverified.
+
+Checked 17 Dec 2026 (re-check before use): Shopify Basic €36/mo or €27/mo billed yearly; Shopify Payments 2.1 % + €0.30 for EEA cards; with another payment provider Shopify Basic adds a 2 % transaction fee (shopify.com/de/preise). PayPal Checkout 2.99 % + €0.39 (PayPal DE merchant fees, 4 Nov 2026).
+
+## Worksheet (all in EUR, prices to EU consumers include VAT)
+
+```
+Gross price (shown to customer)          P
+- VAT (DE 19 %; OSS: customer's country)  P - P/1.19
+= Net revenue                             N = P/1.19
+- Product cost incl. shipping to customer C   (supplier quote, not the listing price)
+- Payment fee                             F   (provider %, + fixed fee, on gross P)
+- Platform transaction fee (if any)       T
+- Packaging / WEEE / battery compliance   K   (small, but real; from your dual-system and ear contracts)
+- Returns allowance                       R   (return rate × (refund loss + return shipping); 14-day right is mandatory)
+= Contribution before ads                 M = N - C - F - T - K - R
+
+Break-even cost per acquisition (CPA)     = M
+Break-even ROAS (on gross revenue)        = P / M
+Target CPA for profit                     = M - desired profit per order
+```
+
+Fixed monthly costs (Shopify plan, apps, domain, legal-text service, accountant, insurance) come on top: divide by expected orders per month.
+
+## Example (shape only, numbers unverified)
+
+Lamp bought for 8.00 incl. shipping, sold for 29.90:
+N = 25.13 · C = 8.00 · F ≈ 1.25 · T = 0 · K ≈ 0.30 · R ≈ 2.00 → M ≈ 13.60
+→ break-even CPA ≈ 13.60, break-even ROAS ≈ 2.2. With paid social CPAs often above that for a 30 € impulse product, the store loses money unless price, AOV (bundles) or CPA improve.
+
+## Rules of thumb
+
+- Aim for gross price ≥ 3× landed cost for paid-ads products; below that, the ads eat everything.
+- A compliant product (EU responsible person, CE documents, EU warehouse) costs more than the cheapest listing. Recalculate with the compliant supplier's price before deciding.
+- Raise AOV before cutting price: bundles, 2-for-1, add-ons.
