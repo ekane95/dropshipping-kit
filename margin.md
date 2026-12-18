@@ -18,19 +18,21 @@ Gross price (shown to customer)          P
 - Packaging / WEEE / battery compliance   K   (small, but real; from your dual-system and ear contracts)
 - Returns allowance                       R   (return rate × (refund loss + return shipping); 14-day right is mandatory)
 = Contribution before ads                 M = N - C - F - T - K - R
+- Fixed costs per order                   X = monthly fixed costs / expected orders per month
+= Contribution after fixed costs          A = M - X
 
-Break-even cost per acquisition (CPA)     = M
-Break-even ROAS (on gross revenue)        = P / M
-Target CPA for profit                     = M - desired profit per order
+Break-even cost per acquisition (CPA)     = A   (= M when you enter no fixed costs)
+Break-even ROAS (on gross revenue)        = P / A
+Target CPA for profit                     = A - desired profit per order
 ```
 
-Fixed monthly costs (Shopify plan, apps, domain, legal-text service, accountant, insurance) come on top: divide by expected orders per month.
+Fixed monthly costs: Shopify plan, apps, domain, legal-text service, accountant, insurance. In `margin.py` pass them as `--monthly-fixed` together with `--orders` (expected orders per month, above 0); the script stops with an error if `--orders` is missing.
 
 ## Example (fees checked 17 Dec 2026; returns are an assumption)
 
 Lamp bought for 8.00 incl. shipping, sold for 29.90, Shopify Payments, 10 % returns at 20.00 loss each:
 `python3 margin.py --price 29.90 --cost 8 --pay-pct 2.1 --pay-fixed 0.30 --compliance 0.30 --return-rate 10 --return-loss 20`
-N = 25.13 · C = 8.00 · F = 0.93 · T = 0 · K = 0.30 · R = 2.00 → M = 13.90
+N = 25.13 · C = 8.00 · F = 0.93 · T = 0 · K = 0.30 · R = 2.00 → M = 13.90 · no fixed costs entered, so X = 0 and A = 13.90
 → break-even CPA 13.90, break-even ROAS 2.15. With paid-social CPAs often above that for a 30 € impulse product (unverified), the store loses money unless price, AOV (bundles) or CPA improve.
 
 ## Rules of thumb

@@ -46,4 +46,4 @@ One useful buying guide per niche beats 50 thin posts: comparison tables, measur
 
 - Search Console Performance report: AI Overviews impressions and clicks are counted inside normal Web search results; there is no separate filter for them (unverified whether this has changed; check the report).
 - Analytics: track referrals from `chatgpt.com`, `perplexity.ai`, `claude.ai`, `gemini.google.com`, `copilot.microsoft.com`.
-- Manual: once a month, ask each assistant the 10 questions your buyers ask and log who gets cited. If PostHog is connected, its AEO product (`analyzing-ai-citations` skill) automates this.
+- Manual: once a month, ask each assistant the 10 questions your buyers ask and log who gets cited. Optional: if you already use PostHog, its AEO product (`analyzing-ai-citations` skill) can automate this; the manual check works without it (unverified whether that product is still offered).
