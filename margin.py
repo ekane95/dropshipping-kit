@@ -7,6 +7,8 @@ Example:
 
 All amounts in EUR. --price is the gross price the customer pays (incl. VAT).
 Fees are not built in on purpose: pass the current ones from the provider's pricing page.
+Break-even CPA is the contribution after fixed costs per order (equal to the
+contribution before ads when no --monthly-fixed is given).
 """
 import argparse
 
@@ -17,7 +19,7 @@ def calc(a):
     pay = a.price * a.pay_pct / 100 + a.pay_fixed
     platform = a.price * a.platform_pct / 100
     returns = a.return_rate / 100 * a.return_loss
-    fixed = a.monthly_fixed / a.orders if a.orders else 0.0
+    fixed = a.monthly_fixed / a.orders if a.monthly_fixed else 0.0
     contrib = net - a.cost - pay - platform - a.compliance - returns
     after_fixed = contrib - fixed
     return {
@@ -50,6 +52,8 @@ def main():
     p.add_argument("--orders", type=float, default=0.0, help="expected orders per month")
     p.add_argument("--profit", type=float, default=0.0, help="desired profit per order, for target CPA")
     a = p.parse_args()
+    if a.monthly_fixed and a.orders <= 0:
+        p.error("--monthly-fixed needs --orders greater than 0 (expected orders per month)")
 
     rows, cpa = calc(a)
     for k, v in rows.items():

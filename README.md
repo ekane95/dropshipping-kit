@@ -29,6 +29,7 @@ Restart Claude Code. The skill loads when you ask about a dropshipping or EU e-c
 | `email-retention.md` | Consent rules, double opt-in, e-mail flows |
 | `eu-expansion.md` | Austria, Netherlands, France: VAT, language, payments, packaging |
 | `margin.py` | Calculator: margin, break-even CPA and ROAS (`python3 margin.py --help`) |
+| `test_margin.py` | Checks for the calculator (`python3 test_margin.py`) |
 
 ## License
 

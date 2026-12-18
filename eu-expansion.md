@@ -1,6 +1,6 @@
 # Selling into other EU countries
 
-Expand only after Germany works. Each country adds VAT, language, payment and packaging duties. Checked 17 Dec 2026 where a source is named; everything else is unverified.
+Expand only after Germany works. Each country adds VAT, language, payment and packaging duties. Checked 17 Dec 2026 where a source is named; everything else is unverified. Not legal or tax advice: have a tax adviser and a legal-text service confirm each country before you start selling there.
 
 ## Same everywhere in the EU
 
